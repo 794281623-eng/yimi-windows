@@ -20,3 +20,5 @@ User-agent: Applebot
 Allow: /
 User-agent: PerplexityBot
 Allow: /
+
+Sitemap: https://794281623-eng.github.io/yimi-windows/sitemap.xml
